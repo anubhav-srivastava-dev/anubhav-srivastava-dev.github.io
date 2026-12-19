@@ -26,7 +26,7 @@ I am driven to tackle challenging business problems and craft efficient, maintai
 
 ## ⚡ Skills
 <div align="center">
-  <a href="https://deltadynamo.github.io/">
+  <a href="https://anubhav-srivastava-dev.github.io/">
     <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,aws,maven,eclipse,postman,js,ts,nodejs,express,vscode,jest,git,react&perline=8" alt="MySkills" />
   </a>
 </div>
@@ -38,7 +38,7 @@ I am driven to tackle challenging business problems and craft efficient, maintai
 ---
 
 ## 🌟 Open Source Contributions
-### [OpenLogo](https://github.com/TeamShiksha/openlogo/pulls?q=is%3Apr+assignee%3ADeltaDynamo+is%3Aclosed)
+### [OpenLogo](https://github.com/TeamShiksha/openlogo/pulls?q=is%3Apr+assignee%3Aanubhav-srivastava-dev+is%3Aclosed)
 
 | **Major Contributions**                                                                                     | **PR**                                                        |
 | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
@@ -50,7 +50,7 @@ I am driven to tackle challenging business problems and craft efficient, maintai
 
 <div align="center">
 <h3>Contribution Stats</h3>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DeltaDynamo&theme=blue-green&hide_border=true" width="450" height="225" alt="Github-Contributions"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anubhav-srivastava-dev&theme=blue-green&hide_border=true" width="450" height="225" alt="Github-Contributions"/>
 </div>
 
 ---

@@ -487,4 +487,4 @@ list.remove(1);
 
 ---
 
-Next post in this series : [Core Java Part 2 : Collections Framework (HashMap & HashSet)](https://deltadynamo.github.io/blog/core-java-2-collections-framework-hashmap-hashset/)
+Next post in this series : [Core Java Part 2 : Collections Framework (HashMap & HashSet)](https://anubhav-srivastava-dev.github.io/blog/core-java-2-collections-framework-hashmap-hashset/)

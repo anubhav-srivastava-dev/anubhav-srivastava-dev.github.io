@@ -22,7 +22,7 @@ Git is a free and open source **distributed version control system (DVCS)** desi
 ## 1. Core Components of Git Architecture
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/DeltaDynamo/DeltaDynamo.github.io/refs/heads/main/_blog/git/git-essential-commands/assets/git-wkf-diagram.webp" alt="Banner" style="width:90%">
+    <img src="https://raw.githubusercontent.com/anubhav-srivastava-dev/anubhav-srivastava-dev.github.io/refs/heads/main/_blog/git/git-essential-commands/assets/git-wkf-diagram.webp" alt="Banner" style="width:90%">
 </div>
 
 ### 1.1 Working Directory

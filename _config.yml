@@ -4,7 +4,7 @@ description: Personal Website
 author:
   name: Anubhav Srivastava
 
-url: "https://deltadynamo.github.io"
+url: "https://anubhav-srivastava-dev.github.io/"
 baseurl: ""
 
 collections:
@@ -29,7 +29,7 @@ minima:
   social_links:
     - title: Github
       icon: github
-      url: "https://github.com/DeltaDynamo"
+      url: "https://github.com/anubhav-srivastava-dev"
     - title: LinkedIn
       icon: linkedin
       url: "https://www.linkedin.com/in/anubhavsrivastavain"

@@ -270,4 +270,4 @@ They may be slightly slower than `HashMap` or `HashSet` for huge data because of
 
 ---
 
-Next post in this series : [Core Java Part 2 : Collections Framework (Fail-Fast vs Fail-Safe Iterators & Comparators)](https://deltadynamo.github.io/blog/core-java-2-collections-framework-iterators-comparators/)
+Next post in this series : [Core Java Part 2 : Collections Framework (Fail-Fast vs Fail-Safe Iterators & Comparators)](https://anubhav-srivastava-dev.github.io/blog/core-java-2-collections-framework-iterators-comparators/)

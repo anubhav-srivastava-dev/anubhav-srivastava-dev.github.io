@@ -467,4 +467,4 @@ In worst cases (lots of collisions): O(n)
 
 ---
 
-Next post in this series : [Core Java Part 2 : Collections Framework (TreeMap & TreeSet)](https://deltadynamo.github.io/blog/core-java-2-collections-framework-treemap-treeset)
+Next post in this series : [Core Java Part 2 : Collections Framework (TreeMap & TreeSet)](https://anubhav-srivastava-dev.github.io/blog/core-java-2-collections-framework-treemap-treeset)
