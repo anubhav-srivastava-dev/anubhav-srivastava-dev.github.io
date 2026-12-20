@@ -54,7 +54,7 @@
     }
   ],
   "skills": {
-    "backend": ["Java", "Spring Boot", "Node.js", "Express"],
+    "backend": ["Java", "Spring Boot", "Microservices"],
     "data_cloud": ["MySQL", "MongoDB", "AWS"],
     "languages": [],
     "frontend": ["React"],
