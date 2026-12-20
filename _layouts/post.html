@@ -17,7 +17,7 @@ layout: base
     <p class="post-meta">
       {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
       <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        Created @ {{ page.date | date: date_format }}
+        Published @ {{ page.date | date: date_format }}
       </time>
       {%- if page.modified_date -%}
         • 

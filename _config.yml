@@ -1,5 +1,5 @@
 title: Anubhav Srivastava
-description: Personal Website
+description: Portfolio
 
 author:
   name: Anubhav Srivastava
@@ -33,3 +33,5 @@ minima:
     - title: LinkedIn
       icon: linkedin
       url: "https://www.linkedin.com/in/anubhavsrivastavain"
+
+blog_posts_per_page: 9

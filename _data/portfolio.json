@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "eyebrow": "backend engineer · bangalore, india",
+    "name": "",
+    "status": "Associate Consultant @ Infosys",
+    "tagline": "I build backend systems that stay predictable when the business rules get messy.",
+    "bio": "Backend engineer, open-source contributor, and curious learner. I work at the intersection of transactional Java services, relational persistence, clean API design, and production observability.",
+    "jsonEndpoint": "/blog.html",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/anubhav-srivastava-dev",
+        "icon": "github",
+        "external": true
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/anubhavsrivastavain",
+        "icon": "linkedin",
+        "external": true
+      }
+    ]
+  },
+  "metrics": [
+    { "value": "3+ yrs", "label": "Backend Engineering Experience" },
+    { "value": "1 Domain", "label": "Financial Services" },
+    { "value": "2+ OSS", "label": "Projects Contributed to" }
+  ],
+  "experience": [
+    {
+      "role": "Associate Consultant",
+      "company": "Infosys Limited",
+      "period": "Oct 2026 – Present",
+      "current": true,
+      "summary": "",
+      "highlights": [
+        "Part of the development team building enterprise-grade Financial solutions using Java, Spring Boot, Microservices, RDBMS etc. focussing on backend services, critical business workflows, and high-reliability transaction-oriented systems."
+      ],
+      "tags": ["Java", "Spring Boot", "Microservices", "AWS", "Unix", "SQL / RDBMS", "Financial Services"]
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Tata Consultancy Services",
+      "period": "Oct 2023 – Oct 2026",
+      "current": false,
+      "summary": "",
+      "highlights": [
+        "<strong>Developed core modules of a Java/SpringBoot microservice</strong> for Policy Exit, Maturity, Retirement and Projection financial calculations, implementing business rule processing and transaction centric REST APIs supporting <strong>1.2M+ life and pension policies</strong>.",
+        "Optimized and refactored legacy backend services and persistence layers through SQL query tuning, Hibernate optimization, caching strategies, and efficient data access patterns, <strong>reducing execution time by 20%</strong> and improving maintainability.",
+        "Collaborated with cross-functional teams to plan, implement, and deliver product-aligned features.",
+        "<strong>Developed a customizable Excel data transformation tool</strong>, enabling users to select data regions, define row/column based identifying parameters, and apply date-based versioning to normalize heterogeneous Excel formats into a clean, structured Excel output suitable for direct import into database tables; thus automating a previously manual process, <strong>significantly reducing developer effort and enabling creation of 300K+ production-ready database records</strong>."
+      ],
+      "tags": ["Java", "Spring Boot", "Microservices", "REST APIs", "SQL / RDBMS", "Financial Services"]
+    }
+  ],
+  "skills": {
+    "backend": ["Java", "Spring Boot", "Node.js", "Express"],
+    "data_cloud": ["MySQL", "MongoDB", "AWS"],
+    "languages": [],
+    "frontend": ["React"],
+    "tooling": ["Maven", "Eclipse", "Postman", "VS Code", "Jest", "Git"]
+  },
+  "certifications": [
+    {
+      "title": "Generative AI Leader Certification",
+      "issuer": "Google Cloud",
+      "badge": "GCP",
+      "category": "Cloud & AI",
+      "verifiedBy": "Credly",
+      "summary": "Covers foundation model concepts, grounding and RAG patterns, prompt design, agentic workflows, and responsible AI governance on Google Cloud.",
+      "tags": ["Foundation Models", "Grounding & RAG", "Responsible AI"],
+      "url": "https://www.credly.com/badges/b2281318-8c36-4278-96ef-031e3f699814/public_url"
+    }
+  ],
+  "openSource": [
+    {
+      "name": "OpenLogo",
+      "url": "https://github.com/TeamShiksha/openlogo/pulls?q=is%3Apr+assignee%3Aanubhav-srivastava-dev+is%3Aclosed",
+      "contributions": [
+        {
+          "summary": "Rewrote several backend services for seamless MongoDB integration, optimizing data handling post Firebase migration",
+          "pr": "#345",
+          "url": "https://github.com/TeamShiksha/logoexecutive/pull/345"
+        },
+        {
+          "summary": "Built Logo Search API v1.0 with domain-based search, API key authentication, and validation",
+          "pr": "#366",
+          "url": "https://github.com/TeamShiksha/logoexecutive/pull/366"
+        },
+        {
+          "summary": "Integrated New Relic for logs and application monitoring",
+          "pr": "#398",
+          "url": "https://github.com/TeamShiksha/logoexecutive/pull/398"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "heading": "Contribution Stats",
+    "imageUrl": "https://github-readme-streak-stats.herokuapp.com/?user=anubhav-srivastava-dev&theme=blue-green&hide_border=true",
+    "alt": "Github-Contributions",
+    "width": 450,
+    "height": 225
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Engineering",
+      "institution": "University Institute of Technology, The University of Burdwan",
+      "period": "Aug 2019 – Aug 2023",
+      "summary": "Graduated with a Bachelor's degree in Electronics and Communication Engineering, securing the department's second-highest GPA, with a strong academic foundation in engineering principles, computational concepts, and analytical problem-solving.",
+      "badge": "CGPA 9.06 / 10",
+      "coursework": [
+        "Object-Oriented Programming",
+        "Data Structures & Algorithms",
+        "Computer Networks",
+        "Mathematics",
+        "Computer Architecture"
+      ]
+    }
+  ]
+}
